@@ -17,7 +17,7 @@
 
 ### 🚀 Projetos
 
-- **[InvenTI](https://github.com/Rickzss/InvenTI):**sistema web de inventário de ativos de TI com Java, Spring Boot e MySQL, com testes automatizados e proteção CSRF
+- **[InvenTI](https://github.com/Rickzss/InvenTI):** sistema web de inventário de ativos de TI com Java, Spring Boot e MySQL, com testes automatizados e proteção CSRF
 - **[RPG Castelo Infinito](https://github.com/Rickzss/RPG-_Castelo-Infinito):** RPG textual em Java, projeto acadêmico para ensinar estruturas de repetição
 
 ### 📫 Contato
