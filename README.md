@@ -2,20 +2,23 @@
 
 💻 Profissional de Suporte e Infraestrutura de TI
 
-🎯 Foco em Redes, Linux, Cloud e DevOps
+🎯 Construindo meu caminho para Cloud e DevOps
 
 ### 🛠️ Tecnologias e estudos
 
-- **Infraestrutura:** Suporte técnico, troubleshooting e fundamentos de redes
-- **Sistemas:** Linux e administração de sistemas
-- **DevOps:** Git, GitHub, Docker e Cloud Computing
-- **Complementares:** Java, SQL e Spring Boot
+- **Suporte e infraestrutura:** Windows 10/11, Microsoft 365, hardware e troubleshooting
+- **Redes:** fundamentos de TCP/IP, DNS e DHCP
+- **Desenvolvimento:** Java, Spring Boot, SQL, Git e GitHub
+
+### 📚 Estudando agora
+
+- Linux e administração de sistemas
+- Docker e cloud computing
 
 ### 🚀 Projetos
 
-- **InvenTI:** Sistema de inventário com Java e Spring Boot
-- **RPG Castelo Infinito:** Projeto acadêmico em Java
-- **Laboratórios:** Estudos práticos de infraestrutura e redes *(em desenvolvimento)*
+- **InvenTI:** sistema web de inventário de ativos de TI com Java, Spring Boot e MySQL, com testes automatizados e proteção CSRF
+- **RPG Castelo Infinito:** RPG textual em Java, projeto acadêmico para ensinar estruturas de repetição
 
 ### 📫 Contato
 
